@@ -11,8 +11,9 @@ export const company = {
   office: '+233 302 816 218',
   whatsapp: '233547595308', // international format, no + or spaces
   email: 'info@salemestate.com',
-  address: 'Salem House, Spintex Road, Accra',
-  poBox: 'P.O. Box TNE 209, Accra, Ghana',
+  address: 'Salem House on the Spintex Road Accra Kotobabi Traffic Light.',
+  gps: 'GZ-143-7694',
+  poBox: 'GZ-143-7694',
   hours: 'Mon to Fri, 9 AM to 5 PM',
   founded: 1995,
 };
