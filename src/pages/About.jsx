@@ -21,7 +21,7 @@ export default function About() {
         </div>
         
         <aside className="panel quote">
-          <h3>CORPORATE VISION/ MISSION</h3>
+          <h3>CORPORATE MISSION</h3>
           <p>Salem Homes aims at “providing quality housing estates where satisfied customers own or are owners of wonderful homes at incomparable prices in pristine and beautifully landscaped communities”.</p>
           <p className="muted">Active member of GREDA since 1999.</p>
         </aside>
